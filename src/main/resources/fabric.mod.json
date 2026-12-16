@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "sandevistan_trails",
+  "version": "${version}",
+  "name": "Sandevistan Trails",
+  "description": "Убирает стандартные пузырьки эффекта Скорости у игроков и оставляет разноцветные остаточные силуэты в стиле Cyberpunk: Edgerunners.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.sandevistan.SandevistanClient"
+    ]
+  },
+  "mixins": [
+    "sandevistan_trails.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}

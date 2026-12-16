@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.example.sandevistan.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "LivingEntityEffectsMixin",
+    "LevelRendererAfterimageMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
